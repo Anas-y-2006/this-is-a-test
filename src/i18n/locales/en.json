@@ -1,0 +1,472 @@
+{
+  "common": {
+    "next": "Next",
+    "previous": "Previous",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "add": "Add",
+    "remove": "Remove",
+    "loading": "Loading...",
+    "search": "Search",
+    "filter": "Filter",
+    "actions": "Actions",
+    "status": "Status",
+    "name": "Name",
+    "description": "Description",
+    "date": "Date",
+    "time": "Time",
+    "select": "Select",
+    "selectOption": "Select Option",
+    "page": "Page",
+    "of": "of",
+    "ok": "OK"
+  },
+  "pagination": {
+    "selectedRows": "{{count}} of {{total}} row(s) selected",
+    "rowsPerPage": "Rows per page",
+    "showingResults": "Showing {{start}} - {{end}} of {{total}}",
+    "pageOf": "Page {{current}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next",
+    "first": "First",
+    "last": "Last",
+    "noResults": "No results"
+  },
+  "classes": {
+    "title": "Classes",
+    "description": "Add classes and their details for each academic term",
+    "button": "Add Class",
+    "breadcrumb": {
+      "classes": "Classes",
+      "createClass": "Create New Class",
+      "editClass": "Edit Class"
+    },
+    "stepper": {
+      "steps": {
+        "classSettings": {
+          "title": "Class Settings",
+          "description": "Set class settings and schedule"
+        },
+        "classInformation": {
+          "title": "Class Information",
+          "description": "Enter basic class information"
+        }
+      }
+    },
+    "fields": {
+      "className": {
+        "label": "Class Name",
+        "placeholder": "Class A"
+      },
+      "semester": {
+        "label": "Academic Term",
+        "placeholder": "Choose academic term"
+      },
+      "course": {
+        "label": "Course",
+        "placeholder": "Choose courses"
+      },
+      "hasLevels": {
+        "label": "Unified class with specific levels"
+      },
+      "levels": {
+        "placeholder": "Choose levels"
+      },
+      "academicSupervisor": {
+        "label": "Academic Supervisor",
+        "placeholder": "Choose academic supervisor"
+      },
+      "administrativeSupervisor": {
+        "label": "Administrative Supervisor",
+        "placeholder": "Choose administrative supervisor"
+      },
+      "teacher": {
+        "label": "Teacher",
+        "placeholder": "Choose teacher"
+      },
+      "notes": {
+        "label": "Class Notes",
+        "placeholder": "Enter note"
+      },
+      "maxStudents": {
+        "label": "Maximum Students",
+        "placeholder": "50"
+      },
+      "allowedGender": {
+        "label": "Allowed Gender",
+        "options": {
+          "male": "Male",
+          "female": "Female",
+          "both": "Mixed"
+        }
+      },
+      "learningMethod": {
+        "label": "Learning Method",
+        "options": {
+          "in_person": "In Person",
+          "online": "Online"
+        }
+      },
+      "ageFrom": {
+        "label": "Age From",
+        "placeholder": "18"
+      },
+      "ageTo": {
+        "label": "Age To",
+        "placeholder": "25"
+      },
+      "registrationStartDate": {
+        "label": "Registration Start Date",
+        "placeholder": "day / month / year"
+      },
+      "registrationEndDate": {
+        "label": "Registration End Date",
+        "placeholder": "day / month / year"
+      },
+      "whatsAppGroupLink": {
+        "label": "WhatsApp Group Link",
+        "placeholder": "https://api.whatsapp.com/123124123213"
+      }
+    },
+    "sections": {
+      "supervisorsInfo": {
+        "title": "Supervisors and Staff Information"
+      },
+      "schedule": {
+        "title": "Class Schedule"
+      }
+    },
+    "actions": {
+      "edit": "Edit",
+      "addStudent": "Add Student",
+      "approveGrades": "Approve All Class Grades",
+      "copyWhatsAppLink": "Copy WhatsApp Group Link",
+      "deleteClass": "Delete Class",
+      "backToList": "Back to Classes",
+      "updateClass": "Update Class",
+      "saveAndExit": "Save & Exit"
+    },
+    "addStudent": {
+      "title": "Add Student",
+      "description": "Add student to {{className}}",
+      "student": "Student Name",
+      "course": "Course",
+      "level": "Level",
+      "add": "Add",
+      "selectStudent": "Select Student",
+      "selectCourse": "Select Course",
+      "selectLevel": "Select Level",
+      "loading": "Loading...",
+      "noStudentsAvailable": "No students available to add",
+      "noCoursesAvailable": "No courses available",
+      "selectCourseFirst": "Select course first",
+      "pleaseSelectCourseFirst": "Please select course first",
+      "noLevelsAvailable": "No levels available for this course",
+      "noStudentsAlert": {
+        "title": "No Students Available",
+        "description": "There are currently no students available to add to this class."
+      }
+    },
+    "validation": {
+      "classNameRequired": "Class name is required",
+      "courseRequired": "At least one course must be selected",
+      "teacherRequired": "Teacher is required",
+      "academicSupervisorRequired": "Academic supervisor is required",
+      "administrativeSupervisorRequired": "Administrative supervisor is required",
+      "levelsRequired": "At least one level must be selected when specific levels are enabled",
+      "genderRequired": "Allowed gender is required",
+      "maxStudentsMin": "Number of students must be greater than zero",
+      "learningMethodRequired": "Learning method is required",
+      "whatsAppLinkInvalid": "WhatsApp link is invalid",
+      "scheduleRequired": "At least one day must be selected"
+    },
+    "modals": {
+      "deleteClass": {
+        "title": "Delete Class",
+        "description": "Are you sure you want to delete this class? This action cannot be undone."
+      },
+      "approveGrades": {
+        "title": "Approve Grades",
+        "description": "Are you sure you want to approve all grades for this class?"
+      }
+    },
+    "notifications": {
+      "deleteSuccess": "Class deleted successfully",
+      "deleteError": "Error occurred while deleting class",
+      "approveGradesSuccess": "Grades approved successfully",
+      "approveGradesError": "Error occurred while approving grades",
+      "whatsAppLinkCopied": "WhatsApp link copied to clipboard",
+      "whatsAppLinkError": "Error occurred while copying WhatsApp link",
+      "addStudentSuccess": "Student added successfully",
+      "addStudentError": "Error occurred while adding student",
+      "updateSuccess": "Class updated successfully",
+      "updateError": "Error occurred while updating class"
+    },
+    "errors": {
+      "notFound": "Class not found",
+      "notFoundDescription": "The class you're looking for doesn't exist or has been deleted.",
+      "loadingError": "Error loading class data"
+    },
+    "tabs": {
+      "lectures": "Lectures",
+      "students": "Students",
+      "exams": "Exams",
+      "assignments": "Assignments"
+    },
+    "table": {
+      "section": "Section",
+      "academicTerm": "Academic Term",
+      "course": "Course",
+      "scheduleDays": "Schedule Days",
+      "status": "Status",
+      "searchClasses": "Search classes...",
+      "actions": {
+        "edit": "Edit",
+        "addStudent": "Add Student",
+        "approveGrades": "Approve Grades",
+        "copyWhatsAppLink": "Copy WhatsApp Link",
+        "deleteClass": "Delete Class"
+      },
+      "states": {
+        "loading": "Loading...",
+        "errorLoadingData": "Error loading data"
+      }
+    },
+    "status": {
+      "active": "Active",
+      "completed": "Completed",
+      "inactive": "Inactive"
+    },
+    "empty": {
+      "title": "No classes found",
+      "description": "Start by creating your first class"
+    },
+    "lectures": {
+      "table": {
+        "name": "Lecture Name",
+        "week": "Week",
+        "content": "Content",
+        "attendance": "Attendance",
+        "status": "Status"
+      },
+      "status": {
+        "completed": "Completed",
+        "scheduled": "Scheduled",
+        "missing_info": "Missing Some Info"
+      },
+      "empty": {
+        "title": "No lectures found",
+        "description": "No lectures have been scheduled for this class yet"
+      }
+    }
+  },
+  "courses": {
+    "title": "Courses",
+    "description": "Manage courses and categories for your academy",
+    "button": "Add Course",
+    "breadcrumb": {
+      "courses": "Courses",
+      "createCourse": "Create New Course",
+      "editCourse": "Edit Course"
+    },
+    "tabs": {
+      "courses": "Courses",
+      "categories": "Categories"
+    },
+    "table": {
+      "courseName": "Course Name",
+      "category": "Category",
+      "classesPerWeek": "Classes/Week",
+      "successMark": "Success Mark",
+      "status": "Status",
+      "searchCourses": "Search courses...",
+      "actions": {
+        "edit": "Edit",
+        "viewDetails": "View Details",
+        "deleteCourse": "Delete Course"
+      },
+      "states": {
+        "loading": "Loading...",
+        "errorLoadingData": "Error loading data"
+      }
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "empty": {
+      "title": "No courses found",
+      "description": "Start by creating your first course"
+    },
+    "errors": {
+      "loadingError": "Error loading courses",
+      "loadingErrorDescription": "Unable to load courses data. Please try again."
+    },
+    "notifications": {
+      "deleteSuccess": "Course deleted successfully",
+      "deleteError": "Error occurred while deleting course"
+    },
+    "modals": {
+      "deleteCourse": {
+        "title": "Delete Course",
+        "description": "Are you sure you want to delete this course? This action cannot be undone."
+      }
+    },
+    "creation": {
+      "header": {
+        "title": "Add Course",
+        "description": "Course management and creation page"
+      },
+      "steps": {
+        "courseInfo": "Course Information",
+        "levels": "Levels"
+      },
+      "stepper": {
+        "steps": {
+          "courseInformation": "Course Information",
+          "courseInformationDesc": "Enter basic course information",
+          "levels": "Levels",
+          "levelsDesc": "Add course levels"
+        }
+      },
+      "buttons": {
+        "next": "Next",
+        "saveAsDraft": "Save as Draft"
+      },
+      "form": {
+        "title": "Course Information",
+        "imageUpload": {
+          "label": "Course Image",
+          "preview": "Course image preview",
+          "dragAndDrop": "Drag and drop an image here",
+          "orClickToSelect": "or click to select",
+          "selectFile": "Select File",
+          "supportedFormats": "Supported formats: JPG, PNG, GIF (Max: 5MB)",
+          "cropTitle": "Crop Course Image"
+        },
+        "category": {
+          "label": "Category",
+          "placeholder": "Select Category"
+        },
+        "courseName": {
+          "label": "Course Name",
+          "placeholder": "Enter course name"
+        },
+        "successMark": {
+          "label": "Success Mark (%)",
+          "placeholder": "60"
+        },
+        "weeklyMeetings": {
+          "label": "Weekly Meetings Count",
+          "placeholder": "1"
+        },
+        "description": {
+          "label": "Course Description",
+          "placeholder": "Enter description"
+        }
+      },
+      "levels": {
+        "weeklymeetings": "weekly meetings",
+        "weeklymeeting": "weekly meeting",
+        "successmark": "Success Mark",
+        "addnewlevel": "Add Another Level",
+        "form": {
+          "validation": {
+            "general": {
+              "error": "Validation error"
+            },
+            "courseName": {
+              "minLength": "Course name must be at least 2 characters",
+              "maxLength": "Course name must be less than 100 characters"
+            },
+            "category": {
+              "required": "Category is required"
+            },
+            "successMark": {
+              "required": "Success mark is required",
+              "range": "Success mark must be between 0 and 100"
+            },
+            "weeklyMeetings": {
+              "required": "Weekly meetings is required",
+              "minimum": "Weekly meetings must be at least 1"
+            },
+            "description": {
+              "minLength": "Description must be at least 10 characters",
+              "maxLength": "Description must be less than 1000 characters"
+            },
+            "level": {
+              "general": {
+                "error": "Level validation failed"
+              },
+              "name": {
+                "required": "Level name is required"
+              },
+              "meetings": {
+                "minimum": "At least 1 meeting is required",
+                "maximum": "Maximum 10 meetings allowed"
+              },
+              "passingMark": {
+                "minimum": "Passing mark must be at least 0",
+                "maximum": "Passing mark cannot exceed 100"
+              }
+            }
+          },
+          "inputs": {
+            "meetings": "Number of Meetings",
+            "successmake": "Success Mark (%)",
+            "levelname": "Level Name"
+          },
+          "placeholders": {
+            "levelName": "Diligent Second Level",
+            "meetings": "10",
+            "passingMark": "90"
+          },
+          "buttons": {
+            "cancel": "Cancel",
+            "saving": "Saving...",
+            "addLevel": "Add Level",
+            "saveChanges": "Save Changes"
+          }
+        }
+      }
+    },
+    "categories": {
+      "button": "Add Category",
+      "title": "Categories",
+      "description": "Manage course categories",
+      "table": {
+        "categoryName": "Category Name",
+        "description": "Description",
+        "courseCount": "Course Count",
+        "courses": "courses",
+        "createdOn": "Created On",
+        "searchCategories": "Search categories...",
+        "actions": {
+          "edit": "Edit",
+          "viewCourses": "View Courses",
+          "deleteCategory": "Delete Category"
+        },
+        "states": {
+          "loading": "Loading..."
+        }
+      },
+      "empty": {
+        "title": "No categories found",
+        "description": "Start by creating your first category"
+      },
+      "notifications": {
+        "deleteCategorySuccess": "Category deleted successfully",
+        "deleteCategoryError": "Error occurred while deleting category"
+      },
+      "modals": {
+        "deleteCategory": {
+          "title": "Delete Category",
+          "description": "Are you sure you want to delete this category? This action cannot be undone."
+        }
+      }
+    }
+  }
+}

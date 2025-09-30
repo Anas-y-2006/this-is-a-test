@@ -1,0 +1,8 @@
+export { SignInPage } from './SignInPage'
+export { SignUpPage } from './SignUpPage'
+export { ForgotPasswordPage } from './ForgotPasswordPage'
+export { ConfirmEmailPage } from './ConfirmEmailPage'
+export { OTPLoginPage } from './OTPLoginPage'
+export { MagicLinkRequestPage } from './MagicLinkRequestPage'
+export { MagicLinkVerifyPage } from './MagicLinkVerifyPage'
+export { AuthErrorPage } from './AuthErrorPage'

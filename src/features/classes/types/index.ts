@@ -1,0 +1,7 @@
+export * from './class'
+export * from './class-creation'
+export * from './tabs'
+export * from './lectures'
+export * from './exams'
+export * from './assignments'
+export * from './students'

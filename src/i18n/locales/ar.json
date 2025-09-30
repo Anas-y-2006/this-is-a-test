@@ -1,0 +1,733 @@
+{
+  "common": {
+    "next": "التالي",
+    "previous": "السابق",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "add": "إضافة",
+    "remove": "إزالة",
+    "moving": "جاري النقل...",
+    "loading": "جاري التحميل...",
+    "search": "بحث",
+    "filter": "تصفية",
+    "actions": "الإجراءات",
+    "status": "الحالة",
+    "name": "الاسم",
+    "description": "الوصف",
+    "date": "التاريخ",
+    "time": "الوقت",
+    "select": "اختيار",
+    "selectOption": "اختر خيار",
+    "page": "صفحة",
+    "of": "من",
+    "ok": "موافق"
+  },
+  "pagination": {
+    "selectedRows": "{{count}} من {{total}} صف محدد",
+    "rowsPerPage": "صفوف لكل صفحة",
+    "showingResults": "عرض {{start}} - {{end}} من {{total}}",
+    "pageOf": "صفحة {{current}} من {{total}}",
+    "previous": "السابق",
+    "next": "التالي",
+    "first": "الأول",
+    "last": "الأخير",
+    "noResults": "لا توجد نتائج"
+  },
+  "sidebar": {
+    "title": "أكاديمية الصفاء",
+    "description": "لتعليم العلوم الشرعية"
+  },
+  "navigation": {
+    "home": "الرئيسية",
+    "users": "المستخدمين",
+    "management": {
+      "title": "الإدارة",
+      "items": {
+        "countries": "الدول",
+        "lookups": "القوائم",
+        "settings": "الإعدادات",
+        "contacts": "جهات الاتصال",
+        "permissions": "الصلاحيات",
+        "roles": "الأدوار",
+        "contactUs": "اتصل بنا",
+        "subscribers": "المشتركين في النشرة الإخبارية",
+        "systemLogs": "سجلات النظام",
+        "templates": "القوالب",
+        "currencies": "العملات",
+        "trainerRates": "معايير تقييم المدربين",
+        "managementStandards": "معايير الإدارة",
+        "academicStandards": "معايير الإشراف الأكاديمي",
+        "expulsion": "الفصل"
+      }
+    },
+    "content": "المحتوى",
+    "exams": "الإمتحانات",
+    "students": "الطلاب",
+    "classes": "الشعب",
+    "semesters": "الفصول",
+    "courses": {
+      "title": "الدورات",
+      "items": {
+        "courses": "الدورات",
+        "categories": "الفئات"
+      }
+    },
+    "settings": "الإعدادات"
+  },
+  "classes": {
+    "title": "الشُعب",
+    "description": "اضف الشُعب وتفاصيلها لكل فصل دراسي",
+    "button": "إضافة شعبة",
+    "create": {
+      "button": "إنشاء شعبة جديدة",
+      "title": "إنشاء شعبة جديدة",
+      "description": "أنشئ شعبة جديدة للطلاب"
+    },
+    "empty": {
+      "title": "لا يوجد شُعب الان",
+      "description": "لا يوجد شُعب حتى الان، يمكنك إنشاء شعبة جديدة"
+    },
+    "search": {
+      "placeholder": "أبحث عن شُعبة"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط",
+      "completed": "مكتمل",
+      "cancelled": "ملغي"
+    },
+    "table": {
+      "name": "اسم الشُعبة",
+      "semester": "الفصل الدراسي",
+      "students": "عدد الطلاب",
+      "instructors": "المدرس",
+      "schedule": "المواعيد",
+      "days": "أيام",
+      "section": "الشعبة",
+      "academicTerm": "الفصل الدراسي",
+      "course": "الدورة",
+      "scheduleDays": "أيام الدوام",
+      "status": "حالة",
+      "searchClasses": "أبحث عن شُعبة",
+      "studentName": "اسم الطالب",
+      "studentId": "رقم الطالب",
+      "actions": {
+        "edit": "تعديل",
+        "addStudent": "إضافة طالب",
+        "approveGrades": "إعتماد جميع علامات الشعبة",
+        "copyWhatsAppLink": "نسخ رابط مجموعة الواتساب",
+        "deleteClass": "حذف الشعبة"
+      },
+      "pagination": {
+        "showingResults": "عرض {{start}} - {{end}} من {{total}}",
+        "pageOf": "صفحة {{current}} من {{total}}",
+        "previous": "السابق",
+        "next": "التالي"
+      },
+      "states": {
+        "loading": "جاري التحميل...",
+        "errorLoadingData": "حدث خطأ في تحميل البيانات",
+        "noData": "لا توجد بيانات للعرض"
+      },
+      "confirmDeleteClass": "هل أنت متأكد من حذف هذه الشعبة؟"
+    },
+    "form": {
+      "semester": "الفصل الدراسي",
+      "course": "الدورة",
+      "unified": "شعبة موحدة وذات مستويات محددة",
+      "levels": "المستويات",
+      "capacity": "العدد المسموح",
+      "teachingMethod": "طريقة التدريس",
+      "ageRange": "الفئة العمرية",
+      "startDate": "تاريخ البداية",
+      "endDate": "تاريخ النهاية",
+      "maxStudents": "الحد الأقصى للطلاب",
+      "years": "سنة",
+      "name": {
+        "label": "اسم الشُعبة",
+        "placeholder": "الشعبة A"
+      },
+      "notes": {
+        "label": "ملاحظات عن الشٌعبة",
+        "placeholder": "ادخل الملاحظة"
+      },
+      "gender": {
+        "label": "الجنس",
+        "male": "ذكور فقط",
+        "female": "إناث فقط",
+        "mixed": "مختلط"
+      },
+      "supervisors": {
+        "title": "معلومات عن المشرفين والإداريين",
+        "academic": "المشرق الأكاديمي",
+        "administrative": "المشرف الإداري",
+        "teacher": "المعلم"
+      },
+      "schedule": {
+        "title": "مواعيد الشعبة"
+      }
+    },
+    "creation": {
+      "steps": {
+        "information": {
+          "title": "معلومات الشُعبة",
+          "description": "أدخل المعلومات الأساسية للشعبة"
+        },
+        "settings": {
+          "title": "إعدادات الشُعبة",
+          "description": "حدد إعدادات ومواعيد الشعبة"
+        }
+      },
+      "create": "إنشاء الشعبة"
+    },
+    "addStudent": {
+      "title": "إضافة طالب",
+      "description": "إضافة طالب الى الشعبة {{className}}",
+      "student": "اسم الطالب",
+      "course": "الدورة",
+      "level": "المستوى",
+      "add": "إضافة",
+      "selectStudent": "اختر الطالب",
+      "selectCourse": "اختر الدورة",
+      "selectLevel": "اختر المستوى",
+      "loading": "جاري التحميل...",
+      "noStudentsAvailable": "لا يوجد طلاب متاحون للإضافة",
+      "noCoursesAvailable": "لا توجد دورات متاحة",
+      "selectCourseFirst": "اختر الدورة أولاً",
+      "pleaseSelectCourseFirst": "يرجى اختيار الدورة أولاً",
+      "noLevelsAvailable": "لا توجد مستويات متاحة لهذه الدورة",
+      "noStudentsAlert": {
+        "title": "لا يوجد طلاب متاحون",
+        "description": "لا يوجد طلاب متاحون للإضافة إلى هذه الشعبة في الوقت الحالي."
+      }
+    },
+    "moveStudent": {
+      "title": "نقل طالب لشعبة ثانية",
+      "description": "نقل الطالب الى شعبة ثانية يعني ازالته من هذه الشعبة وتحويله الى دورة اخرى",
+      "student": "الطالب",
+      "targetClass": "الشعبة",
+      "move": "نقل الطالب",
+      "selectStudent": "اختر الطالب",
+      "selectTargetClass": "اختر الشعبة المستهدفة",
+      "loadingClasses": "جاري تحميل الشُعب...",
+      "noClassesAvailable": "لا توجد شُعب أخرى متاحة للنقل إليها",
+      "warning": "سيتم نقل الطالب الى الشعبة المختارة وهذا يعني نقل جميع معلوماته الاكاديمية لهذه الشعبة"
+    },
+    "delete": {
+      "confirm": "هل أنت متأكد من حذف هذه الشعبة؟"
+    },
+    "breadcrumb": {
+      "classes": "الشُعب",
+      "createClass": "إنشاء شعبة جديدة",
+      "editClass": "تعديل الشعبة"
+    },
+    "stepper": {
+      "steps": {
+        "classSettings": {
+          "title": "إعدادات الشعبة",
+          "description": "حدد إعدادات ومواعيد الشعبة"
+        },
+        "classInformation": {
+          "title": "معلومات الشعبة",
+          "description": "أدخل المعلومات الأساسية للشعبة"
+        }
+      }
+    },
+    "fields": {
+      "className": {
+        "label": "اسم الشعبة",
+        "placeholder": "الشعبة A"
+      },
+      "semester": {
+        "label": "الفصل الدراسي",
+        "placeholder": "اختر الفصل الدراسي"
+      },
+      "course": {
+        "label": "الدورة",
+        "placeholder": "اختر الدورات"
+      },
+      "hasLevels": {
+        "label": "شعبة موحدة وذات مستويات محددة"
+      },
+      "levels": {
+        "placeholder": "اختر المستويات"
+      },
+      "academicSupervisor": {
+        "label": "المشرف الأكاديمي",
+        "placeholder": "اختر المشرف الأكاديمي"
+      },
+      "administrativeSupervisor": {
+        "label": "المشرف الإداري",
+        "placeholder": "اختر المشرف الإداري"
+      },
+      "teacher": {
+        "label": "المعلم",
+        "placeholder": "اختر المعلم"
+      },
+      "notes": {
+        "label": "ملاحظات عن الشعبة",
+        "placeholder": "ادخل الملاحظة"
+      },
+      "maxStudents": {
+        "label": "عدد الطلاب المسموح",
+        "placeholder": "50"
+      },
+      "allowedGender": {
+        "label": "الجنس المسموح",
+        "options": {
+          "male": "ذكور",
+          "female": "إناث",
+          "both": "مختلط"
+        }
+      },
+      "learningMethod": {
+        "label": "طريقة التعليم",
+        "options": {
+          "in_person": "حضوري",
+          "online": "عبر الإنترنت"
+        }
+      },
+      "ageFrom": {
+        "label": "العمر من",
+        "placeholder": "18"
+      },
+      "ageTo": {
+        "label": "العمر إلى",
+        "placeholder": "25"
+      },
+      "registrationStartDate": {
+        "label": "تاريخ بداية التسجيل",
+        "placeholder": "يوم / شهر / سنة"
+      },
+      "registrationEndDate": {
+        "label": "تاريخ نهاية التسجيل",
+        "placeholder": "يوم / شهر / سنة"
+      },
+      "whatsAppGroupLink": {
+        "label": "رابط مجموعة الواتساب",
+        "placeholder": "https://api.whatsapp.com/123124123213"
+      }
+    },
+    "sections": {
+      "supervisorsInfo": {
+        "title": "معلومات عن المشرفين والإداريين"
+      },
+      "schedule": {
+        "title": "مواعيد الشعبة"
+      }
+    },
+    "actions": {
+      "edit": "تعديل",
+      "addStudent": "إضافة طالب",
+      "approveGrades": "إعتماد جميع علامات الشعبة",
+      "copyWhatsAppLink": "نسخ رابط مجموعة الواتساب",
+      "deleteClass": "حذف الشعبة",
+      "backToList": "العودة إلى الشُعب",
+      "updateClass": "تحديث الشعبة",
+      "saveAndExit": "حفظ والخروج"
+    },
+    "validation": {
+      "classNameRequired": "اسم الشعبة مطلوب",
+      "courseRequired": "يجب اختيار دورة واحدة على الأقل",
+      "teacherRequired": "المعلم مطلوب",
+      "academicSupervisorRequired": "المشرف الأكاديمي مطلوب",
+      "administrativeSupervisorRequired": "المشرف الإداري مطلوب",
+      "levelsRequired": "يجب اختيار مستوى واحد على الأقل عند تفعيل المستويات المحددة",
+      "genderRequired": "الجنس المسموح مطلوب",
+      "maxStudentsMin": "عدد الطلاب يجب أن يكون أكثر من صفر",
+      "learningMethodRequired": "طريقة التعليم مطلوبة",
+      "whatsAppLinkInvalid": "رابط الواتساب غير صحيح",
+      "scheduleRequired": "يجب اختيار يوم واحد على الأقل"
+    },
+    "modals": {
+      "deleteClass": {
+        "title": "حذف الشعبة",
+        "description": "هل أنت متأكد من حذف هذه الشعبة؟ لا يمكن التراجع عن هذا الإجراء."
+      },
+      "approveGrades": {
+        "title": "إعتماد العلامات",
+        "description": "هل أنت متأكد من إعتماد جميع علامات هذه الشعبة؟"
+      }
+    },
+    "notifications": {
+      "deleteSuccess": "تم حذف الشعبة بنجاح",
+      "deleteError": "حدث خطأ أثناء حذف الشعبة",
+      "approveGradesSuccess": "تم إعتماد العلامات بنجاح",
+      "approveGradesError": "حدث خطأ أثناء إعتماد العلامات",
+      "whatsAppLinkCopied": "تم نسخ رابط الواتساب",
+      "whatsAppLinkError": "حدث خطأ أثناء نسخ رابط الواتساب",
+      "addStudentSuccess": "تم إضافة الطالب بنجاح",
+      "addStudentError": "حدث خطأ أثناء إضافة الطالب",
+      "moveStudentSuccess": "تم نقل الطالب بنجاح",
+      "moveStudentError": "حدث خطأ أثناء نقل الطالب",
+      "updateSuccess": "تم تحديث الشعبة بنجاح",
+      "updateError": "حدث خطأ أثناء تحديث الشعبة"
+    },
+    "tabs": {
+      "lectures": "اللقاءات",
+      "students": "الطلاب",
+      "exams": "الإمتحانات",
+      "assignments": "الواجبات"
+    },
+    "lectures": {
+      "search": {
+        "placeholder": "البحث في اللقاءات..."
+      },
+      "status": {
+        "completed": "مكتمل",
+        "scheduled": "في المستقبل",
+        "missing_info": "المعلومات غير مكتملة"
+      },
+      "table": {
+        "name": "اللقاء",
+        "week": "الأسبوع",
+        "content": "المحتوى",
+        "attendance": "الحضور و الغياب",
+        "status": "حالة اللقاء"
+      },
+      "empty": {
+        "title": "لا توجد لقاءات",
+        "description": "لا توجد لقاءات مجدولة لهذه الشعبة حتى الآن"
+      }
+    },
+    "students": {
+      "search": {
+        "placeholder": "البحث في الطلاب..."
+      },
+      "table": {
+        "columns": {
+          "studentName": "اسم الطالب",
+          "course": "الدورة",
+          "overallMark": "العلامة الإجمالية",
+          "absenceCount": "عدد الغياب",
+          "alertCount": "عدد التنبيهات",
+          "status": "الحالة",
+          "actions": "الإجراءات"
+        },
+        "empty": {
+          "title": "لا يوجد طلاب",
+          "description": "لا يوجد طلاب مسجلين في هذه الشعبة حتى الآن"
+        },
+        "noMark": "لا توجد علامة"
+      },
+      "status": {
+        "good": "جيد",
+        "warning": "تحذير",
+        "bad": "سيء",
+        "withdrawn": "منسحب",
+        "kicked": "مطرود"
+      },
+      "actions": {
+        "viewDetails": "عرض التفاصيل",
+        "moveStudent": "نقل الطالب",
+        "withdrawStudent": "سحب الطالب",
+        "kickStudent": "طرد الطالب",
+        "addAlert": "إضافة تنبيه",
+        "removeStudent": "إزالة الطالب"
+      },
+      "sorting": {
+        "studentName": "ترتيب حسب اسم الطالب",
+        "course": "ترتيب حسب الدورة",
+        "overallMark": "ترتيب حسب العلامة",
+        "absenceCount": "ترتيب حسب الغياب",
+        "alertCount": "ترتيب حسب التنبيهات"
+      }
+    },
+    "exams": {
+      "empty": {
+        "title": "لا توجد امتحانات",
+        "description": "لا توجد امتحانات مجدولة لهذه الشعبة حتى الآن"
+      }
+    },
+    "assignments": {
+      "actions": {
+        "add": "إضافة واجب"
+      },
+      "empty": {
+        "title": "لا توجد واجبات",
+        "description": "لا توجد واجبات مضافة لهذه الشعبة حتى الآن"
+      }
+    },
+    "errors": {
+      "notFound": "الشعبة غير موجودة",
+      "notFoundDescription": "الشعبة التي تبحث عنها غير موجودة أو تم حذفها.",
+      "loadingError": "خطأ في تحميل بيانات الشعبة"
+    }
+  },
+  "users": {
+    "title": "المستخدمين",
+    "description": "صفحة اضافة المستخدمين وتعديل معلوماتهم",
+    "button": "إضافة مستخدم",
+    "tabs": {
+      "students": "الطلاب",
+      "trainers": "المدربين",
+      "employees": "الموظفين",
+      "admins": "المشرفين"
+    },
+    "breadcrumb": {
+      "users": "المستخدمين",
+      "createUser": "إنشاء مستخدم جديد"
+    }
+  },
+  "categories": {
+    "header": {
+      "title": "الفئات",
+      "description": "صفحة الفئات لدورات المرفقة والمقدمة من المنصة",
+      "button": "إنشاء فئة جديدة"
+    },
+    "modal": {
+      "title": "اضافة فئة جديدة",
+      "input": {
+        "label": "اسم الفئة *",
+        "placeholder": "أدخل اسم الفئة",
+        "errors": {
+          "required": "اسم الفئة مطلوب",
+          "minimum": "اسم الفئة يجب أن يكون أكثر من حرفين"
+        }
+      },
+      "textarea": {
+        "label": "شرح عن الفئة",
+        "placeholder": "اشرح الفئة",
+        "errors": {
+          "maximum": "الوصف لا يجب أن يتجاوز 500 حرف'"
+        }
+      },
+      "buttons": {
+        "add": "اضافة فئة"
+      }
+    },
+    "table": {
+      "headers": {
+        "name": "اسم الفئة",
+        "description": "الشرح"
+      }
+    }
+  },
+  "courses": {
+    "title": "الدورات",
+    "description": "صفحة ادارة الدورات واضافتها",
+    "button": "إضافة دورة",
+    "creation": {
+      "header": {
+        "title": "إضافة دورة",
+        "description": "صفحة ادارة الدورات واضافتها"
+      },
+      "steps": {
+        "courseInfo": "معلومات الدورة",
+        "levels": "المستويات"
+      },
+      "stepper": {
+        "steps": {
+          "courseInformation": "معلومات الدورة",
+          "courseInformationDesc": "أدخل المعلومات الأساسية للدورة",
+          "levels": "المستويات",
+          "levelsDesc": "أضف مستويات الدورة"
+        }
+      },
+      "buttons": {
+        "next": "التالي",
+        "saveAsDraft": "حفظ كمسودة"
+      },
+      "form": {
+        "title": "معلومات عن الدورة",
+        "imageUpload": {
+          "label": "صورة الدورة",
+          "preview": "معاينة صورة الدورة",
+          "dragAndDrop": "اسحب وأفلت صورة هنا",
+          "orClickToSelect": "أو انقر للاختيار",
+          "selectFile": "اختر ملف",
+          "supportedFormats": "الصيغ المدعومة: JPG, PNG, GIF (الحد الأقصى: 5MB)",
+          "cropTitle": "اقتصاص صورة الدورة"
+        },
+        "category": {
+          "label": "الفئة",
+          "placeholder": "اختر الفئة"
+        },
+        "courseName": {
+          "label": "اسم الدورة",
+          "placeholder": "اكتب هنا"
+        },
+        "successMark": {
+          "label": "علامة النجاح",
+          "placeholder": "اكتب هنا"
+        },
+        "weeklyMeetings": {
+          "label": "عدد اللقاءات في الاسبوع",
+          "placeholder": "اكتب هنا"
+        },
+        "description": {
+          "label": "شرح عن الدورة",
+          "placeholder": "اكتب هنا"
+        }
+      },
+      "levels": {
+        "weeklymeetings": "لقاءات اسبوعياً",
+        "weeklymeeting": "لقاء اسبوعياً",
+        "successmark": "علامة النجاح",
+        "addnewlevel": "اضف مستوئ اخر",
+        "form": {
+          "validation": {
+            "general": {
+              "error": "خطأ في التحقق"
+            },
+            "courseName": {
+              "minLength": "يجب أن يكون اسم الدورة على الأقل حرفين",
+              "maxLength": "يجب أن يكون اسم الدورة أقل من 100 حرف"
+            },
+            "category": {
+              "required": "الفئة مطلوبة"
+            },
+            "successMark": {
+              "required": "علامة النجاح مطلوبة",
+              "range": "يجب أن تكون علامة النجاح بين 0 و 100"
+            },
+            "weeklyMeetings": {
+              "required": "الاجتماعات الأسبوعية مطلوبة",
+              "minimum": "يجب أن تكون الاجتماعات الأسبوعية على الأقل 1"
+            },
+            "description": {
+              "minLength": "يجب أن يكون الوصف على الأقل 10 أحرف",
+              "maxLength": "يجب أن يكون الوصف أقل من 1000 حرف"
+            },
+            "level": {
+              "general": {
+                "error": "فشل في التحقق من المستوى"
+              },
+              "name": {
+                "required": "اسم المستوى مطلوب"
+              },
+              "meetings": {
+                "minimum": "مطلوب اجتماع واحد على الأقل",
+                "maximum": "الحد الأقصى 10 اجتماعات"
+              },
+              "passingMark": {
+                "minimum": "يجب أن تكون علامة النجاح على الأقل 0",
+                "maximum": "لا يمكن أن تتجاوز علامة النجاح 100"
+              }
+            }
+          },
+          "inputs": {
+            "meetings": "عدد اللقاءات",
+            "successmake": "علامة النجاح (٪)",
+            "levelname": "اسم المستوى"
+          },
+          "placeholders": {
+            "levelName": "المستوى المجتهد الثاني",
+            "meetings": "10",
+            "passingMark": "90"
+          },
+          "buttons": {
+            "cancel": "إلغاء",
+            "saving": "جاري الحفظ...",
+            "addLevel": "إضافة المستوى",
+            "saveChanges": "حفظ التغييرات"
+          }
+        }
+      }
+    },
+    "empty": {
+      "title": "لا يوجد دورات الان",
+      "description": "لا يوجد دورات حتى الان، يمكنك إنشاء دورة جديدة"
+    },
+    "tabs": {
+      "courses": "الدورات",
+      "categories": "الفئات"
+    },
+    "table": {
+      "courseName": "اسم الدورة",
+      "category": "الفئة",
+      "classesPerWeek": "حصص/أسبوع",
+      "successMark": "علامة النجاح",
+      "status": "الحالة",
+      "searchCourses": "البحث في الدورات...",
+      "actions": {
+        "edit": "تعديل",
+        "viewDetails": "عرض التفاصيل",
+        "deleteCourse": "حذف الدورة"
+      },
+      "states": {
+        "loading": "جاري التحميل...",
+        "errorLoadingData": "خطأ في تحميل البيانات"
+      }
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    },
+    "errors": {
+      "loadingError": "خطأ في تحميل الدورات",
+      "loadingErrorDescription": "تعذر تحميل بيانات الدورات. يرجى المحاولة مرة أخرى."
+    },
+    "notifications": {
+      "deleteSuccess": "تم حذف الدورة بنجاح",
+      "deleteError": "حدث خطأ أثناء حذف الدورة"
+    },
+    "modals": {
+      "deleteCourse": {
+        "title": "حذف الدورة",
+        "description": "هل أنت متأكد من حذف هذه الدورة؟ لا يمكن التراجع عن هذا الإجراء."
+      }
+    },
+    "categories": {
+      "button": "إضافة فئة",
+      "title": "الفئات",
+      "description": "إدارة فئات الدورات",
+      "table": {
+        "categoryName": "اسم الفئة",
+        "description": "الوصف",
+        "courseCount": "عدد الدورات",
+        "courses": "دورات",
+        "createdOn": "تاريخ الإنشاء",
+        "searchCategories": "البحث في الفئات...",
+        "actions": {
+          "edit": "تعديل",
+          "viewCourses": "عرض الدورات",
+          "deleteCategory": "حذف الفئة"
+        },
+        "states": {
+          "loading": "جاري التحميل..."
+        }
+      },
+      "empty": {
+        "title": "لا توجد فئات",
+        "description": "ابدأ بإنشاء فئتك الأولى"
+      },
+      "notifications": {
+        "deleteCategorySuccess": "تم حذف الفئة بنجاح",
+        "deleteCategoryError": "حدث خطأ أثناء حذف الفئة"
+      },
+      "modals": {
+        "deleteCategory": {
+          "title": "حذف الفئة",
+          "description": "هل أنت متأكد من حذف هذه الفئة؟ لا يمكن التراجع عن هذا الإجراء."
+        }
+      }
+    }
+  },
+  "stepper": {
+    "buttons": {
+      "previous": "السابق",
+      "next": "التالي",
+      "complete": "إكمال",
+      "reset": "إعادة تعيين",
+      "cancel": "إلغاء",
+      "processing": "جاري المعالجة...",
+      "saveAsDraft": "حفظ كمسودة"
+    },
+    "optional": "اختياري",
+    "status": {
+      "completed": "مكتمل",
+      "current": "الخطوة الحالية",
+      "pending": "في الانتظار"
+    },
+    "messages": {
+      "completionSuccess": "تم إكمال العملية بنجاح!",
+      "completionError": "حدث خطأ أثناء إكمال العملية.",
+      "validationError": "يرجى إكمال جميع الحقول المطلوبة قبل المتابعة.",
+      "resetConfirmation": "هل أنت متأكد من أنك تريد إعادة تعيين جميع التقدم؟"
+    }
+  }
+}

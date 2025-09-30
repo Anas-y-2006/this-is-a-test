@@ -1,0 +1,26 @@
+import type { IconProps } from './types'
+
+export const Calendar = ({
+  size = 24,
+  className = '',
+  color = 'currentColor',
+  ...props
+}: IconProps) => {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      className={className}
+      {...props}
+    >
+      <path
+        d="M13.75 3.25H16.75C16.9489 3.25 17.1397 3.32902 17.2803 3.46967C17.421 3.61032 17.5 3.80109 17.5 4V16C17.5 16.1989 17.421 16.3897 17.2803 16.5303C17.1397 16.671 16.9489 16.75 16.75 16.75H3.25C3.05109 16.75 2.86032 16.671 2.71967 16.5303C2.57902 16.3897 2.5 16.1989 2.5 16V4C2.5 3.80109 2.57902 3.61032 2.71967 3.46967C2.86032 3.32902 3.05109 3.25 3.25 3.25H6.25V1.75H7.75V3.25H12.25V1.75H13.75V3.25ZM4 7.75V15.25H16V7.75H4ZM5.5 10.75H9.25V13.75H5.5V10.75Z"
+        fill="#5C5C5C"
+      />
+    </svg>
+  )
+}
+
+export default Calendar
